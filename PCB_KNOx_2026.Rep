@@ -1,0 +1,17 @@
+Export log for : PCB_KNOx_2026.Rep
+AddingPadStyle (Default)
+AddingPadStyle P:EX158Y158D1581
+AddingPadStyle P:EX100Y100D511
+AddingPadStyle P:EX110Y110D471
+AddingPadStyle P:EX110Y110D311
+AddingPadStyle P:EX138Y138D511
+AddingPadStyle P:SX138Y138D511
+Adding ViaStyle (Default)
+Adding TextStyle (Default)
+Adding TextStyle T:H60W10
+Adding PatternDef RELAY_SRD-12VDC-SL-C_1
+Adding PatternDef 1711725_1
+Adding CompDef RELAY_SRD-12VDC-SL-C_1
+Adding CompDef 1711725_1
+ 
+EndLog

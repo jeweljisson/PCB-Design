@@ -1,0 +1,78 @@
+P-CAD Schematic ASCII File Export Log :
+   Current document: C:\Users\jisson\Desktop\KNOX 2026\PCB_KNOx_2026.sch
+   BeginLog
+      Information : 
+      Information :   Start exporting symbols
+      Information :    Exporting symbol definition(s) for component [SRD-12VDC-SL-C]
+      Warning :     Symbol name [SRD-12VDC-SL-C], mode [Normal], part [1] changed to [SRD-12VDC-SL-C_1_N]
+      Warning :     Rectangle [-300mil : -300mil]-[300mil : 300mil] exported as lines.
+      Information : Start exporting the symbol definitions for power ports
+      Warning :     End exporting the symbol defintions for power ports
+      Information :   End exporting symbols
+      Information : 
+      Information : 
+      Information :   Start exporting components
+      Information :    Exporting component [SRD-12VDC-SL-C]
+      Information : Start exporting component definitions for power ports
+      Warning :     End exporting component definitions for powerports
+      Information :   End exporting components
+      Information : 
+   EndLog
+   Imported succesfully!
+ 
+      Information : Start export of netlist
+      Information : Start export of component instances
+      Information : End export of component instances
+      Information : Start export of nets
+      Information : End export of nets
+      Information : End export of netlist
+      Warning :     Workspace size [180000 : 180000] exceeds maximum limit which is [60000 : 60000] units. Some objects may fall outside workspace
+      Information : Start exporting the objects for sheet [1711725]
+      Information : Start WIRES export
+      Information : End WIRES export
+      Information : Start BUSES export
+      Information : End BUSES export
+      Information : Start PORTS export
+      Information : End PORTS export
+      Warning :     Rectangle [200mil : -200mil]-[600mil : 100mil] exported as lines.
+      Warning :     P-CAD doesn't support object type [Unknown]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Information : End exporting the objects for sheet [1711725]
+      Information : Start exporting the objects for sheet [PCB_KNOx_2026]
+      Information : Start WIRES export
+      Information : End WIRES export
+      Information : Start BUSES export
+      Information : End BUSES export
+      Information : Start PORTS export
+      Information : End PORTS export
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     Exporting powerport at [4540mil : 4530mil] as component with designator [PP121]
+      Warning :     Exporting powerport at [4360mil : 4350mil] as component with designator [GND1]
+      Information : End exporting the objects for sheet [PCB_KNOx_2026]
+EndLog
